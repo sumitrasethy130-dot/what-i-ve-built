@@ -26,19 +26,22 @@ body{
 }
 .menu li{
     margin-left: 35px;
-    color: white;
-    cursor: pointer;
-    font-size: 18px;
+    list-style: none;
 }
 .menu li a{
     text-decoration: none;
     color:white ;
     font-size: 18px;
     font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
 }
 
 .menu li a:hover{
     color: gold;
+}
+.menu li a:active{
+    color: #39ff14;
 }
 .home{
     background: #09012d;
@@ -366,4 +369,11 @@ body{
     .copyright {
         margin-top: 45px;
     }
+}
+html{
+    scroll-behavior: smooth;
+}
+
+section{
+    scroll-margin-top: 90px;
 }
