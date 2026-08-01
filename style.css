@@ -149,35 +149,221 @@ body{
     height:90px;
     border-radius:50%;
 }
+/* ================================
+   EDUCATION & EXPERIENCE
+================================ */
 
-.education-box,
-.experience-box{
-    width:75%;
-    margin:auto;
-    background:#fff;
-    padding:25px;
-    border-radius:12px;
-    box-shadow:0 5px 15px rgba(0,0,0,.15);
+.education-section {
+    background: #ffffff;
+    padding: 70px 8%;
 }
 
-.contact-container{
-    display:flex;
-    justify-content:space-between;
-    gap:50px;
-    flex-wrap:wrap;
+.education-section h2 {
+    font-size: 36px;
+    color: #111333;
+    margin-bottom: 45px;
 }
 
-.contact-info{
-    width:40%;
+.education-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    padding: 25px 0;
+
+    border-bottom: 1px solid #eeeeee;
 }
 
-.contact-form{
-    width:50%;
+.education-details {
+    max-width: 750px;
+}
+
+.education-details h3 {
+    font-size: 21px;
+    color: #171717;
+    margin-bottom: 8px;
+}
+
+.education-details p {
+    font-size: 16px;
+    color: #555555;
+    line-height: 1.6;
+    margin: 4px 0;
+}
+
+.education-year {
+    font-size: 17px;
+    font-weight: 600;
+    color: #222222;
+
+    min-width: 150px;
+    text-align: right;
+}
+
+
+/* ================================
+   CONTACT SECTION
+================================ */
+
+.contact-section {
+    background: #07002f;
+    color: white;
+
+    padding: 55px 8% 25px;
+
+    min-height: 420px;
+
+    position: relative;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 70px;
+}
+
+
+/* Contact information */
+
+.contact-info {
+    width: 45%;
+}
+
+.contact-info h2 {
+    color: #39ff14;
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+.contact-info p {
+    font-size: 18px;
+    margin: 18px 0;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.contact-info p span {
+    color: #ffffff;
+}
+
+
+/* Contact Form */
+
+.contact-form {
+    width: 50%;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
 }
 
 .contact-form input,
-.contact-form textarea{
-    width:100%;
-    margin:10px 0;
-    padding:12px;
+.contact-form textarea {
+    width: 100%;
+
+    padding: 15px;
+
+    border: 1px solid #aaaaaa;
+    outline: none;
+
+    background: #ffffff;
+    color: #222222;
+
+    font-size: 15px;
+
+    box-sizing: border-box;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    width: fit-content;
+
+    padding: 12px 22px;
+
+    border: none;
+
+    background: #39ff14;
+    color: #07002f;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background: #ffffff;
+}
+
+
+/* Copyright */
+
+.copyright {
+    text-align: center;
+
+    margin-top: 70px;
+
+    font-size: 14px;
+    color: #dddddd;
+}
+
+
+/* ================================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 768px) {
+
+    .education-section {
+        padding: 50px 6%;
+    }
+
+    .education-section h2 {
+        font-size: 30px;
+    }
+
+    .education-item {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .education-year {
+        text-align: left;
+    }
+
+
+    .contact-section {
+        padding: 45px 6% 25px;
+    }
+
+    .contact-container {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .contact-info,
+    .contact-form {
+        width: 100%;
+    }
+
+    .contact-info h2 {
+        font-size: 30px;
+    }
+
+    .contact-info p {
+        font-size: 16px;
+    }
+
+    .copyright {
+        margin-top: 45px;
+    }
 }
